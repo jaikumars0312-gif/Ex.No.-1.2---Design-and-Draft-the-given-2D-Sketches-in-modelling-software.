@@ -36,7 +36,8 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="1911" height="966" alt="Screenshot 2026-11-30 211031" src="https://github.com/user-attachments/assets/d51c48d0-db9d-48f2-8f44-d72871c115dc" />
+ <img width="1517" height="1037" alt="Butterfly Flange Mechanical Drawing Sheet-1" src="https://github.com/user-attachments/assets/57b32834-4361-46a5-a803-0e960f80598f" />
+
 
  
  ## RESULT
